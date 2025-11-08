@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-image: url(headerbg.png);
+     background-size: cover;      
+  background-position: center;  
+  background-repeat: no-repeat; 
+  width: 100%;                  
+  height: 60vh; 
+    margin-top: 10px;
+    text-align: center;
+    padding-top: 200px; 
+}
+.header hr{
+        margin-right: 300px;
+        margin-left: 300px;
+        border: 1px solid aqua;
+        margin-bottom: 20px;
+    }
+.header button{
+        padding: 10px 15px 10px 15px;
+        border-color: aqua;
+        border-radius: 6px;
+        background-color: transparent;
+        color: white;
+        font-size: 15px;
+    }
+.header p{
+    color: white;
+    font-size: 22px;
+}
+.header h1{
+    color: white;
+    font-weight: bold;
+}
+.header .text p{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.logo{
+    display: flex;
+        margin-top: 10px;
+        margin-left: 10px;
+        
+}
+.logo img{
+    width: 3%;
+    height: 30px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+.logo 
+h1{
+    color: gray;
+    font-size: 30px;
+}
+.Text{
+    background-color: azure;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 60px;
+    line-height: 30px;
+}
+.Text h2{
+    margin-bottom: 10px;
+    color: black;
+    font-size: 30px;
+}
+.Text p{
+    color: gray;
+}
+.continer{
+    display: flex;
+           background-color: white;
+           padding-top: 40px;
+}
+.continer1{
+       line-height: 25px;
+       margin-left: 70px;
+}
+.continer1 h4{
+    margin-left: 45px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.continer1 img{
+       margin-left: 70px;
+}
+.continer1 p{
+       margin-left: 45px;
+}
+.continer2{
+       line-height: 25px;
+       margin-left: 70px;
+}
+.continer2 h4{
+    margin-left: 45px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.continer2 img{
+       margin-left: 70px;
+}
+.continer2 p{
+       margin-left: 45px;
+}
+
+.continer3{
+       line-height: 25px;
+       margin-left: 70px;
+}
+.continer3 h4{
+    margin-left: 45px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.continer3 img{
+       margin-left: 70px;
+}
+.continer3 p{
+       margin-left: 45px;
+}
+.showcase{
+    text-align: center;
+    background-color: azure;
+    padding-top: 60px;
+}
+.showcase h2{
+    color: black;
+    padding-bottom: 15px;
+    font-size: 30px;
+}
+.showcase p{
+    color: gray;
+    padding-bottom: 60px;
+}
+.showcase img{
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 20px;
+}
+.subscribe1 input{
+    padding-left: 5px;
+    height: 4vh;
+    width: 30%;
+    margin-bottom: 20px;
+    border-color: gray;
+    background-color: transparent;
+    border-radius: 4px;
+    border-width: 0.1px;
+}
+.subscribe2 input{
+    padding-left: 5px;
+    height: 4vh;
+    width: 30%;
+    margin-bottom: 20px;
+    border-color: gray;
+    background-color: transparent;
+    border-radius: 4px;
+        border-width: 0.1px;
+}
+.subscribe3 input{
+    padding-left: 5px;
+    height: 10vh;
+    width: 30%;
+    border-color: gray;
+    background-color: transparent;
+    border-radius: 4px;
+    border-width: 0.1px;
+    margin-bottom: 20px;
+}
+.background{
+       background-image: url(contactbg.png);
+    width: 100%;
+    height: 86vh;
+}
+.subscribe{
+    background-color: darkslateblue;
+    opacity: 0.8;
+    width: 100%;
+    height: 81vh;
+    text-align: center;
+    padding-top: 40px;
+}
+.subscribe1 h1{
+    padding-bottom: 15px;
+    color: white;
+}
+.subscribe1 p{
+    padding-bottom: 25px;
+    color: gray;
+}
+.checkbox input{
+    margin-right: 10px;
+}
+.checkbox button{
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background-color: transparent;
+    border-radius: 4px;
+    border-color: aqua;
+    color: white;
+}
+.checkbox label{
+    color: white;
+    margin-right: 90px;
+}
+
